@@ -14,41 +14,39 @@
 
   
 
-
+&emsp;
 
 ### 변수이름
 
- camelCase
+ camelCase 사용
 
-
+&emsp;
   
 
 ### 파일 & 생성자 이름
 
- PascalCase
+ PascalCase 사용
   
-
+&emsp;
   
 
 ### 프론트
+ -  리소스 규칙
+    - 모든 파일명 : snake_case 사용
 
-백에서 DB 스키마 작업할 동안 프론트에서 대충 웹 페이지 전체 버튼 위치 정해두기
-
- - 리소스 폴더규칙
- - CSS 변수규칙
-    - kebab-case 사용 - class, id 이름
-        - 처음은 kebab-case 사용하고, 추가속성이 필요할 경우 언더바(_)를 2개 붙여서 사용
-        - ex) red-box__head
-    - button - btn
-    - image - img
+    - CSS 변수 규칙
+        - kebab-case 사용 : class, id 이름
+            - 처음은 kebab-case 사용하고, 추가속성이 필요할 경우 언더바(_)를 2개 붙여서 사용
+            - ex) red-box__head
+        - button : btn
+        - image : img
   
-  
+&emsp;  
 
 ### 백
 
-백에서 DB 스키마 작업할 동안 프론트에서 대충 웹 페이지 전체 버튼 위치 정해두기
   
-
+&emsp;
   
 
 ### 브랜치 
@@ -57,13 +55,13 @@
  - develop에서 branch 따로 가져가서 작업후 develop에 merge
  - 완성 후 main으로 merge하기
 
-  
+&emsp; 
   
 ### merge 규칙
 
  - merge는 다같이 디코에 들어와있거나 만났을때 코드 오류 없는지 확인하고 merge 하기
 
-  
+&emsp;  
   
 ### commit 규칙
 
