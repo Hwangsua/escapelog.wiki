@@ -1,4 +1,4 @@
-## **Bare minimum requirements**
+## **Bare minimum**
 하기 사항은 Demo Day까지 완성할것
 <br>
 
@@ -21,7 +21,7 @@
 
 <br>
 
-## **Advanced requirements**
+## **Advanced**
 
 - 기록 한번에 추가하기
 - 관리자 페이지
@@ -33,7 +33,7 @@
 
 <br>
 
-## **Nightmare requirements**
+## **Nightmare**
 
 - 동시 접속자수 표시
 - 내 결과 내보내기 (자랑하기)
